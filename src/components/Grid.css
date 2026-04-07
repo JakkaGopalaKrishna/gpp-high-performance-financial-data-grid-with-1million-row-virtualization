@@ -1,0 +1,92 @@
+.grid-container {
+  width: 100%;
+  position: relative;
+}
+
+.filters {
+  margin-bottom: 10px;
+}
+
+.grid-scroll {
+  overflow: auto;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.grid-table {
+  position: relative;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.headers {
+  position: sticky;
+  top: 0;
+  background: #f0f0f0;
+  z-index: 10;
+}
+
+.header {
+  padding: 5px;
+  border-right: 1px solid #ccc;
+  cursor: pointer;
+  text-align: left;
+  min-width: 100px;
+}
+
+.header:first-child {
+  min-width: 50px;
+}
+
+.header:nth-child(2) {
+  min-width: 200px;
+}
+
+.pinned-column {
+  position: sticky;
+  background: white;
+  z-index: 5;
+}
+
+.pinned-column:first-child {
+  left: 0;
+}
+
+.pinned-column:nth-child(2) {
+  left: 50px;
+}
+
+.row {
+  /* height: 30px; */ /* Remove from tr, set on cells instead */
+}
+
+.row.selected {
+  background: #e0e0ff;
+}
+
+.cell {
+  padding: 5px;
+  border-right: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 100px;
+  height: 30px; /* Set height on cells for consistent row height */
+  box-sizing: border-box;
+}
+
+.cell:first-child {
+  min-width: 50px;
+}
+
+.cell:nth-child(2) {
+  min-width: 200px;
+}
+
+.cell input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+}
